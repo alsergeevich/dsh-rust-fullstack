@@ -2,6 +2,16 @@
 
 All notable changes to `@alsergeevich/dsh-rust-fullstack` are documented here.
 
+## 0.2.0 — 2026-12-14
+
+### Changed
+
+- Updated for DeepSeek Harness `0.3.0-rc.1`: `engines.dsh` is now `^0.3.0-rc.1`, matching the new runtime line.
+- Aligned `engines.node` with DSH 0.3 (`^24.22.3 || >=26.13.1`).
+- Updated the `tools/pre-execute` approval response to the 0.3 `displayReason` locale map (`{ en, ru }`).
+- Updated the `rust_skill_update` call card kind from `write` to `edit` for the 0.3 tool-call view vocabulary.
+- Updated the pre-step tests to the 0.3 `enter` decision shape.
+
 ## 0.1.2 — 2026-11-25
 
 ### Fixed

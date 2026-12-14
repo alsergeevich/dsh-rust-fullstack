@@ -54,7 +54,7 @@ test('agent/pre-step activates the skill once and injects canonical skill conten
     assert.equal(typeof preStep, 'function')
 
     const msg = userMessage('Please implement an Axum endpoint in src/main.rs.')
-    const next = async () => ({ kind: 'continue', messages: [msg] })
+    const next = async () => ({ kind: 'enter', messages: [msg] })
     const first = await preStep({ agent: { id: 'session-1' }, messages: [msg] }, next)
     assert.equal(first.messages.length, 2)
     assert.match(first.messages[1].content[0].text, /Rust work detected/)
@@ -65,7 +65,7 @@ test('agent/pre-step activates the skill once and injects canonical skill conten
     const second = await preStep({ agent: { id: 'session-1' }, messages: [msg] }, next)
     assert.equal(second.messages.length, 1)
 
-    const empty = async () => ({ kind: 'continue', messages: [] })
+    const empty = async () => ({ kind: 'enter', messages: [] })
     await preStep({ agent: { id: 'session-2' }, messages: [] }, empty)
     assert.ok(first.messages[1].content[0].text.length > 100)
     cleanup()
@@ -94,7 +94,7 @@ test('tool activity is remembered and can activate the next step', async () => {
     )
     assert.equal(write.kind, 'allow')
 
-    const decision = await preStep({ agent: { id: 'session-3' }, messages: [] }, async () => ({ kind: 'continue', messages: [] }))
+    const decision = await preStep({ agent: { id: 'session-3' }, messages: [] }, async () => ({ kind: 'enter', messages: [] }))
     assert.equal(decision.messages.length, 1)
     assert.match(decision.messages[0].content[0].text, /<skill_content name="rust-fullstack-elite">/)
   } finally {
@@ -124,6 +124,9 @@ test('rust_skill_update requires approval unless dry-run', async () => {
       },
     )
     assert.equal(guarded.kind, 'ask')
+    assert.equal(typeof guarded.displayReason, 'object')
+    assert.equal(typeof guarded.displayReason.en, 'string')
+    assert.equal(typeof guarded.displayReason.ru, 'string')
     assert.equal(bypassed, false)
 
     const dry = await preTool(
