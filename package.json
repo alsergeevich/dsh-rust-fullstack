@@ -1,6 +1,6 @@
 {
   "name": "@alsergeevich/dsh-rust-fullstack",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Elite Rust full-stack skill for DSH with automatic activation, official-docs checks, and self-updating skill packs.",
   "license": "MIT",
   "type": "module",
@@ -24,7 +24,7 @@
   ],
   "engines": {
     "node": "^24.22.3 || >=26.13.1",
-    "dsh": "^0.3.0-rc.1"
+    "dsh": "^0.4.0-rc.1"
   },
   "scripts": {
     "test": "node --test",

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "skillVersion": "0.2.0",
-  "pack": "v0.2.0",
-  "generatedAt": "2026-12-14T14:06:23.192Z",
+  "skillVersion": "0.3.0",
+  "pack": "v0.3.0",
+  "generatedAt": "2026-12-27T10:23:28.942Z",
   "files": [
     {
       "path": "SKILL.md",
       "bytes": 20130,
-      "sha256": "6bba66d50ee5a2aefe3e28eebb7217aa11b7c030805d1e799960538c2875bee4"
+      "sha256": "fe72591d4b8e7d50e7455ee47958c25fade38c518416185818568b6a0ea515bb"
     },
     {
       "path": "references/antipatterns.md",

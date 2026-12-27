@@ -2,6 +2,14 @@
 
 All notable changes to `@alsergeevich/dsh-rust-fullstack` are documented here.
 
+## 0.3.0 — 2026-12-27
+
+### Changed
+
+- Updated for DeepSeek Harness `0.4.0-rc.1`: `engines.dsh` is now `^0.4.0-rc.1`.
+- Verified the plugin surfaces against the 0.4 contracts: `ctx.tools.register(tool)`, `PreToolDecision` localized `displayReason`, `PreStepDecision` `enter`, `ctx.skills.get`, `ctx.workingDirectory.ensure`, and the tool-card `read`/`edit` kinds still match.
+- No DSH 0.4 upgrade guide item changes a surface used by this plugin (the applicable 0.3.0-rc.1 → 0.4.0-rc.1 guides concern LLM map declarations, agent factory creation, timers, workspace/session APIs, and Computer Use; this plugin uses none of those).
+
 ## 0.2.0 — 2026-12-14
 
 ### Changed

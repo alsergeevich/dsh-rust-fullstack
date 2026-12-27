@@ -17,20 +17,20 @@ The skill is bundled with the plugin, installed into the global DSH skills direc
 
 ## Requirements
 
-- DeepSeek Harness `^0.3.0-rc.1` (tested against `0.3.0-rc.1`).
-- Node `^24.22.3 || >=26.13.1` (the runtime required by DSH 0.3).
+- DeepSeek Harness `^0.4.0-rc.1` (tested against `0.4.0-rc.1`).
+- Node `^24.22.3 || >=26.13.1` (the runtime required by DSH 0.4).
 - `git` and `pnpm` are required only for installing from GitHub; local-directory installs need neither.
 
 ## Install
 
 ### From GitHub (recommended for other PCs / Desktop DSH)
 
-Current release: [`v0.2.0`](https://github.com/alsergeevich/dsh-rust-fullstack/releases/tag/v0.2.0) at commit `23df460183deb8e18d7368763b101e2d681116a6`.
+Current release: [`v0.3.0`](https://github.com/alsergeevich/dsh-rust-fullstack/releases/tag/v0.3.0).
 
 Use a full 40-character commit SHA so the installed artifact is reproducible and updatable:
 
 ```text
-https://github.com/alsergeevich/dsh-rust-fullstack.git#23df460183deb8e18d7368763b101e2d681116a6
+https://github.com/alsergeevich/dsh-rust-fullstack.git#<40-char-commit>
 ```
 
 In DSH, install with `plugin_manager` action `install_bundle` and that spec as `target`. A repo URL without a commit is accepted for installation but **cannot be updated** by `plugin_manager`; prefer the pinned form.
